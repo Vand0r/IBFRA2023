@@ -10,7 +10,47 @@ Email: lea.vegh@nies.go.jp
 
 Forest ecology, Disturbance ecology, Remote sensing, Modelling, Renewable energy
 
-# Current work - AOGS 2026
+# Fresh papers!
+
+<p style="font-size: 150%; font-weight: bold; margin-top: 1em;">
+Integrating the Japanese vegetation categories and the IUCN global ecosystem typology - a high resolution, terrestrial ecosystem dataset defining <i>Subglobal ecosystem types</i> under <i>Ecosystem functional groups</i>
+</p>
+
+Link for paper: [https://doi.org/10.1111/1440-1703.70157](https://doi.org/10.1111/1440-1703.70157)
+
+Link for the published dataset: [https://doi.org/10.5281/zenodo.23357938](https://doi.org/10.5281/zenodo.23357938)
+
+**Abstract**
+
+The International Union for Conservation of Nature has recently developed a global ecosystem typology (IUCN typology) based on functional characteristics. However, the existing global maps for Level 3 of the typology (*Ecosystem functional groups*, EFGs) have low spatial resolution and fail to recognize certain categories in Japan limiting precise ecosystem analysis for global comparisons. To address these, we developed Level 6 classification, *Subglobal ecosystem types* (SETs), of the IUCN typology in Japan, directly under EFGs, by using the Japanese vegetation maps provided by the Ministry of Environment. First, we systematically identified potential parent EFGs for each Japanese vegetation categories, then conducted repeated iterative expert reviews until consensus was reached. Finally, we incorporated the land-use classification developed by the National Institute for Environmental Studies. The resulting correspondence tables and high-resolution spatial dataset include 133 SETs, belonging to 28 EFGs, 14 *Biomes*, and 7 *Realms*, focusing on terrestrial and related ecosystems. Within these Realms, the Intensive land-use Biome had the largest surface area, followed by Temperate-boreal forests and woodlands. Compared to the global maps, we identified seven new EFGs in Japan and extended the northern geographical range of some subtropical EFGs. SETs along climatic and anthropogenic gradients were challenging to align with existing EFGs, as were SETs related to characteristic vegetation communities in Japan and Asia, such as bamboo forests. The SETs created in this study enhance national assessments by providing spatially explicit information on ecosystem distribution and land-use, therefore can form an integral part of regional and global biodiversity monitoring.
+
+
+**Graphical abstract**
+
+![](GraphAbst_IUCN.jpg) 
+
+
+<p style="font-size: 150%; font-weight: bold; margin-top: 1em;">
+Challenges and ways forward for implementing essential biodiversity and ecosystem service variables in Asia
+</p>
+
+Link to paper: [https://doi.org/10.1111/1440-1703.70163](https://doi.org/10.1111/1440-1703.70163)
+
+**Abstract**
+
+Essential biodiversity variables (EBVs) and essential ecosystem service variables (EESVs) were developed to provide standardized frameworks to link biodiversity and ecosystem observations and to provide policy-relevant indicators. However, their applicability in Asia remains insufficiently explored. Asia is a vast continent characterized by exceptional biodiversity with major knowledge gaps, as well as diverse cultural landscapes, the prevalence of megacities, and high degrees of threat from various human pressures. In this paper, we identify three key features of Asian biodiversity that are not fully captured by current EBV or EESV frameworks: undescribed diversity, socio-ecological production landscapes, and urban green spaces associated with sacred sites in megacities. First, Asia harbors a disproportionate share of the world's undescribed and cryptic species, meaning species-focused EBVs may underestimate biodiversity unless predictive measures of undescribed diversity are incorporated. Second, landscapes shaped by long-term interactions between humans and nature support biodiversity, maintain ecosystem functions, and preserve cultural practices, but they are often overlooked or labeled as degraded in existing classification systems. Third, urban green spaces in Asian megacities, including those around sacred sites, can provide important habitats and ecosystem services, and may also contribute to other effective area-based conservation measures (OECM). The integration of EBVs and EESVs offers a more suitable framework for Asia, especially relating to socio-ecological production landscapes and urban green spaces. To promote EBV-based monitoring in Asia, we need to strengthen regional partnerships, data networks, and capacity building, which should advance biodiversity monitoring across the region.
+
+
+*My part*:
+
+I was preparing the analysis comparing urban green areas in Tokyo and Bangkok, focusing on their potential as biodiversity refuge and providing ecosystem services. This research is part of a larger effort by APBON, the Asia-Pacific Biodiversity Observation Network, trying to map challenges faced by the region in contrast to European or North-American landscapes.
+
+<img src="Layout_Violin_Feb20.jpg">
+*Comparison of urban green areas in Tokyo and Bangkok and the role of Places of Worship (PofW)*
+
+
+
+# Current work - AOGS 2026, manuscript preparation
 
 ## Long-term changes in the functional species composition of Japanese forests under a changing climate
 
@@ -27,49 +67,6 @@ Climate change affects establishment and survival of trees in the forests by mod
 
 
 <img src="QA_pic.png"  width="50%" height="50%">
-
-
-
-
-# Fresh submissions!
-
-<p style="font-size: 150%; font-weight: bold; margin-top: 1em;">
-Challenges and ways forward for implementing essential biodiversity and ecosystem service variables in Asia
-</p>
-
-*Re-submitted after minor revision*
-
-Link to pre-print: [https://www.authorea.com/doi/abs/10.22541/authorea.15003123/v1](https://www.authorea.com/doi/abs/10.22541/authorea.15003123/v1)
-
-**Abstract**
-
-Essential Biodiversity Variables (EBVs) and Essential Ecosystem Service Variables (EESVs) were developed to provide standardized frameworks to link biodiversity and ecosystem observations and to provide policy-relevant indicators. However, their applicability in Asia remains insufficiently explored, a vast continent characterized by exceptional biodiversity with major knowledge gaps, as well as diverse cultural landscapes, prevalence of megacities, and high degrees of threat from various human pressures. In this paper, we identify three key features of Asian biodiversity that are not fully captured by current EBV or EESV frameworks: undescribed diversity, socio-ecological production landscapes, and urban green spaces associated with sacred sites in megacities. First, Asia harbors a disproportionate share of the world’s undescribed and cryptic species, meaning species-focused EBVs may underestimate biodiversity unless predictive measures of latent diversity are incorporated. Second, landscapes shaped by long-term interactions between humans and nature support biodiversity, maintain ecosystem functions, and preserve cultural practices, but they are often overlooked or labeled as degraded in existing classification systems. Third, urban green spaces in Asian megacities, including those around sacred sites, can provide important habitats and ecosystem services, and may also contribute to Other Effective area-based Conservation Measures (OECM). The integration of EBVs and EESVs offers a more suitable framework for Asia, especially relating to socio-ecological production landscapes and urban green spaces. To promote EBV-based monitoring in Asia, we need to strengthen regional partnerships, data networks, and capacity building, which should advance biodiversity monitoring across the region.
-
-
-Link to pre-print: [https://doi.org/10.22541/au.177269411.19684440/v1](https://doi.org/10.22541/au.177269411.19684440/v1)
-
-I was preparing the analysis comparing urban green areas in Tokyo and Bangkok, focusing on their potential as biodiversity refuge and providing ecosystem services. This research is part of a larger effort by APBON, the Asia-Pacific Biodiversity Observation Network, trying to map challenges faced by the region in contrast to European or North-American landscapes.
-
-<img src="Layout_Violin_Feb20.jpg">
-*Comparison of urban green areas in Tokyo and Bangkok and the role of Places of Worship (PofW)*
-
-
-<p style="font-size: 150%; font-weight: bold; margin-top: 1em;">
-Integrating the Japanese vegetation categories and the IUCN global ecosystem typology - a high resolution, terrestrial ecosystem dataset defining <i>Subglobal ecosystem types</i> under <i>Ecosystem functional groups</i>
-</p>
-
-*Waiting for response*
-
-**Abstract**
-
-The International Union for Conservation of Nature has recently developed a global ecosystem typology (IUCN typology) based on functional characteristics. However, the existing global maps for Level 3 of the typology (*Ecosystem functional groups*, EFGs) have low spatial resolution and fail to recognize certain categories in Japan limiting precise ecosystem analysis for global comparisons. To address these, we developed Level 6 classification, *Subglobal ecosystem types* (SETs), of the IUCN typology in Japan, directly under EFGs, by using the Japanese vegetation maps provided by the Ministry of Environment. First, we systematically identified potential parent EFGs for each Japanese vegetation categories, then conducted repeated iterative expert reviews until consensus was reached. Finally, we incorporated the land-use classification developed by the National Institute for Environmental Studies. The resulting correspondence tables and high-resolution spatial dataset include 133 SETs, belonging to 28 EFGs, 14 *Biomes*, and 7 *Realms*, focusing on terrestrial and related ecosystems. Within these Realms, the Intensive land-use Biome had the largest surface area, followed by Temperate-boreal forests and woodlands. Compared to the global maps, we identified seven new EFGs in Japan and extended the northern geographical range of some subtropical EFGs. SETs along climatic and anthropogenic gradients were challenging to align with existing EFGs, as were SETs related to characteristic vegetation communities in Japan and Asia, such as bamboo forests. The SETs created in this study enhance national assessments by providing spatially explicit information on ecosystem distribution and land-use, therefore can form an integral part of regional and global biodiversity monitoring.
-
-
-**Graphical abstract**
-
-![](GraphAbst_IUCN.jpg) 
-
-
 
 
 
