@@ -27,9 +27,7 @@ The International Union for Conservation of Nature has recently developed a glob
 
 **Graphical abstract**
 
-![](GraphAbst_IUCN.jpg) 
-
-![](Abstract_graphj.tif)
+![](Abstract_graphj.jpg)
 
 
 <p style="font-size: 150%; font-weight: bold; margin-top: 1em;">
